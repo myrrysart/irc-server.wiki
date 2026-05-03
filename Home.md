@@ -1,1 +1,1 @@
-Welcome to the irc-server wiki!
+[Irc-server notes](https://github.com/myrrysart/irc-server/wiki/IRC-Server-notes)
