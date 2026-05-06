@@ -94,6 +94,7 @@ High-level flow:
 * `std::unordered_map<int, Client>`
 * `std::unordered_map<std::string, int>`
 * `std::string`
+* `std::string_view`
 * `std::optional` or explicit `hasNick` / `hasUser` flags
 * `enum class` for registration state
 
